@@ -161,13 +161,13 @@ CloudBite/
 
 ## Website Demonstration
 
-![Website Interface](screenshots/website-interface.png?v=2)
+![Website Interface](screenshots/website-interface.png)
 
-![Food Menu](screenshots/food-menu.png?v=2)
+![Food Menu](screenshots/food-menu.png)
 
-![Shopping Cart](screenshots/shopping-cart.png?v=2)
+![Shopping Cart](screenshots/shopping-cart.png)
 
-![Order Success](screenshots/order-success.png?v=2)
+![Order Success](screenshots/order-success.png)
 
 ## Running the Project Locally
 
